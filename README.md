@@ -47,3 +47,4 @@ Uploaded file bytes are processed in memory and are not saved by default. Extrac
 
 ## Project structure
 `app.py`, `config/`, `modules/`, `integrations/`, `database/`, `ui/`, `tests/`, `data/`, `uploads/`, `reports/`, `logs/`, `run.bat`.
+# CareerAi
